@@ -1,70 +1,68 @@
-# Getting Started with Create React App
+# Meu Primeiro Projeto React - Frontend
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Projeto desenvolvido como atividade prática da disciplina **Frameworks Front-end**, ministrada pelo Prof. Me. Deivison S. Takatu, com base na Aula 02 - Configuração do Ambiente de Desenvolvimento.
 
-## Available Scripts
+## 📚 Resumo da Aula
 
-In the project directory, you can run:
+A Aula 02 abordou os conceitos e ferramentas fundamentais para a configuração de um ambiente de desenvolvimento front-end moderno. Os principais tópicos trabalhados foram:
 
-### `npm start`
+- **Versionamento x Backup**: diferença entre um sistema de controle de versão (histórico completo, rastreabilidade e colaboração) e um simples backup (cópia pontual sem rastreio de autoria).
+- **Versionamento Semântico (SemVer)**: padrão `MAJOR.MINOR.PATCH` utilizado para identificar mudanças em um software, indicando correções de bugs, novas funcionalidades compatíveis e alterações que quebram compatibilidade.
+- **Git e Controle de Versão**: instalação e configuração do Git, incluindo os comandos `git config --global user.name` e `git config --global user.email`.
+- **Tags, Branches e Boas Práticas no Git**: uso de tags para marcar versões estáveis do projeto (`git tag`), organização por branches e recomendações como commits pequenos, mensagens claras e testes antes do merge.
+- **IDE e Visual Studio Code**: uso do VS Code como ambiente integrado de desenvolvimento, com suporte a extensões e controle de código-fonte.
+- **Node.js e NPM**: instalação do Node.js (ambiente de execução JavaScript no backend) e do NPM (gerenciador de pacotes responsável por instalar e gerenciar as dependências do projeto via `package.json`).
+- **Criação de Projetos React**: uso do comando `npx create-react-app` para gerar a estrutura inicial de uma aplicação React, incluindo Webpack, Babel e servidor de desenvolvimento local.
+- **Deploy e Hospedagem com Vercel**: publicação de aplicações modernas com integração automática ao GitHub, deploys instantâneos, CDN global e suporte a frameworks como React, Next.js e Vue.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🎯 Proposta da Atividade
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+A atividade proposta consistia em:
 
-### `npm test`
+1. Desenvolver uma aplicação React utilizando o **Visual Studio Code** como ambiente de desenvolvimento.
+2. Utilizar o **Git** para versionar o projeto, realizando commit e push para um repositório no **GitHub**.
+3. Após publicar o código no GitHub, realizar o **deploy da aplicação na Vercel**, conectando o repositório para publicação automática.
+4. Disponibilizar o projeto online por meio de uma **URL pública da Vercel**.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🚀 Sobre o Projeto
 
-### `npm run build`
+Este repositório representa a aplicação React desenvolvida para cumprir a atividade prática proposta na aula, colocando em prática todo o fluxo de configuração de ambiente, versionamento com Git/GitHub e deploy contínuo com a Vercel.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 🔗 Links do Projeto
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- **Aplicação publicada (Vercel):** [meu-primeiro-projeto-react-frontend](https://vercel.com/viniciussouza32/meu-primeiro-projeto-react-frontend)
+- **Repositório (GitHub):** [meu-primeiro-projeto-react-frontend](https://github.com/ViniciuspSouza23/meu-primeiro-projeto-react-frontend)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🛠️ Tecnologias Utilizadas
 
-### `npm run eject`
+- [React](https://react.dev/)
+- [Node.js](https://nodejs.org/)
+- [NPM](https://www.npmjs.com/)
+- [Git](https://git-scm.com/)
+- [GitHub](https://github.com/)
+- [Vercel](https://vercel.com/)
+- [Visual Studio Code](https://code.visualstudio.com/)
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## ⚙️ Como Executar Localmente
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+# Clonar o repositório
+git clone https://github.com/ViniciuspSouza23/meu-primeiro-projeto-react-frontend.git
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+# Acessar a pasta do projeto
+cd meu-primeiro-projeto-react-frontend
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+# Instalar as dependências
+npm install
 
-## Learn More
+# Iniciar o servidor de desenvolvimento
+npm start
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+O projeto ficará disponível em `http://localhost:3000`.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 👨‍🏫 Créditos
 
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- **Disciplina:** Frameworks Front-end
+- **Professor:** Prof. Me. Deivison S. Takatu (deivison.takatu@edu.senai.br)
+- **Instituição:** SENAI
